@@ -1,0 +1,21 @@
+{
+  "name": "@drrock/desktop",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Barbearia Dr. Rock — Aplicativo Desktop com Servidor Local & Instalador 1-Clique",
+  "author": "Barbearia Dr. Rock",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && electron .",
+    "prepare-staging": "node scripts/prepare-staging.mjs",
+    "dist:dir": "npm run prepare-staging && electron-builder --dir --config electron-builder.yml",
+    "dist:win": "npm run prepare-staging && electron-builder --win nsis --config electron-builder.yml"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "electron": "35.7.5",
+    "electron-builder": "^25.1.8",
+    "typescript": "^5.8.2"
+  }
+}

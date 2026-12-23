@@ -1,0 +1,39 @@
+appId: com.barbeariadrrock.app
+productName: Barbearia Dr. Rock
+copyright: Copyright © 2026 Barbearia Dr. Rock
+electronVersion: "35.7.5"
+npmRebuild: false
+nodeGypRebuild: false
+buildDependenciesFromSource: false
+compression: normal
+directories:
+  app: staging
+  output: release
+files:
+  - dist/**/*
+  - package.json
+extraResources:
+  - from: ../web/dist
+    to: web
+  - from: staging-server
+    to: server
+  - from: assets
+    to: assets
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: assets/icon.ico
+  signAndEditExecutable: false
+  artifactName: Barbearia-DrRock-Instalador-${version}.exe
+nsis:
+  oneClick: true
+  perMachine: false
+  allowToChangeInstallationDirectory: false
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Barbearia Dr. Rock
+  runAfterFinish: true
+  installerLanguages:
+    - pt_BR
