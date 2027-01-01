@@ -1,6 +1,6 @@
 {
   "name": "barbearia-drrock",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "private": true,
   "description": "Barbearia Dr. Rock — Sistema completo multi-loja (Desktop 1-Clique, Web & PWA Mobile) com SQLite local, Cloudflare Tunnel, WhatsApp QR Code e Calendário .ics",
   "workspaces": [
