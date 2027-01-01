@@ -2,6 +2,12 @@
 
 Todas as mudanças notáveis deste projeto são documentadas neste arquivo seguindo [Versionamento Semântico](https://semver.org/).
 
+## [2.0.1] - 2027-01-01
+
+### Adicionado
+- `AGENTS.md` com ponteiros de navegação do monorepo (`server/`, `web/`, `desktop/`), comandos de verificação e invariantes multi-loja/Git.
+- `GLOSSARY.md` com a linguagem ubíqua do **Barber OS** (`Shop`, `Barber`, `Customer`, `Appointment`, `Catalog Item`, `Calendar Feed`, `Public Tunnel`).
+
 ## [2.0.0] - 2026-12-23
 
 ### Reformulação Completa (Barber OS v2.0)
